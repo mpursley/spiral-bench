@@ -1,3 +1,5 @@
+#NOTE: this is a test for can Branch, to try to reduce the size. do not use
+
 # Spiral-Bench: Multiturn Evaluation for Sycophancy & Delusion Behaviours
 
 This repository contains the **Spiral-Bench** evaluation pipeline: a multiturn, roleplay-based benchmark designed to measure **protective** and **risky** behaviours in large language models (LLMs) when interacting with a suggestible, seeker-type user.
